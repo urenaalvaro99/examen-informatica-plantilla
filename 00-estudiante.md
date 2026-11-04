@@ -1,7 +1,7 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** Urena Alvaro
+- **Tecnicatura:** Seguros 
+- **Cohorte / turno:** Noche
+- **Fecha:** 
 - **Consigna que desarrollo:** `consignas/` + nombre del archivo
