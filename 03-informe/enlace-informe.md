@@ -1,6 +1,6 @@
 # Informe del módulo
 
-- **Enlace a Google Docs (cualquier persona con el enlace puede ver):** [https://docs.google.com/document/d/1W4raOJCVyHb3LJ4EJRExA2bIBS_-gWzD8MZ_fwPbx8g/edit?tab=t.0#heading=h.wskmol6emivl].
+- **Enlace a Google Docs (cualquier persona con el enlace puede ver):** [[https://docs.google.com/document/d/1W4raOJCVyHb3LJ4EJRExA2bIBS_-gWzD8MZ_fwPbx8g/edit?tab=t.0#heading=h.wskmol6emivl]).
 - **Archivo subido:** `Informe Ejecutivo: Gestión de Riesgos, Coberturas y Costos de Seguro para la Exportación de Yerba Mate.doc`
 
 ## Estructura del informe (1–2 páginas de contenido)
